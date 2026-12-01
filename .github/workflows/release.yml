@@ -17,7 +17,7 @@ jobs:
     needs: ci
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: tag harus sama dengan versi di openapi.yaml dan config.go
         run: |
           v="${GITHUB_REF_NAME#v}"
